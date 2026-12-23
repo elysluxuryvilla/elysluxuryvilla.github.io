@@ -358,3 +358,4 @@ input:focus,select:focus,textarea:focus{border-color:var(--ink);outline:none}
 .site-head.menu-open{background:var(--ink)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
 .foot-logos{display:flex;gap:clamp(16px,3vw,32px);justify-content:center;flex-wrap:wrap}.foot-logos .logo.big img{height:clamp(140px,18vw,200px);width:auto}
 .cta .btns+.btns,.enq-desk .btns+.btns{margin-top:12px}.foot-top .btns{justify-content:center}
+.tgroup{margin-top:28px}.tgroup+.tgroup{margin-top:56px}.tgroup h3{margin:0 0 16px;font-size:clamp(26px,3vw,34px)}.teaser.t2{grid-template-columns:repeat(2,minmax(0,1fr))}@media(min-width:800px){.teaser.t2{grid-template-columns:repeat(2,minmax(0,1fr))}.teaser.t2 img{aspect-ratio:4/3}}.tgroup .btns{margin-top:18px}
