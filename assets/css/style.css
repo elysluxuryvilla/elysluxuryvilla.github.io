@@ -356,3 +356,5 @@ input:focus,select:focus,textarea:focus{border-color:var(--ink);outline:none}
 .contact-grid .enq-desk .form-note{color:var(--muted)}.enq-desk .btn-line{background:transparent}
 .site-head{z-index:1000}.site-head.menu-open{z-index:2000}.nav{z-index:2000}.lb{z-index:3000}body.lock .wa-float{display:none}
 .site-head.menu-open{background:var(--ink)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.foot-logos{display:flex;gap:clamp(16px,3vw,32px);justify-content:center;flex-wrap:wrap}.foot-logos .logo.big img{height:clamp(140px,18vw,200px);width:auto}
+.cta .btns+.btns,.enq-desk .btns+.btns{margin-top:12px}.foot-top .btns{justify-content:center}

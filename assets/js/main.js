@@ -105,7 +105,8 @@
     f.addEventListener('submit', e => {
       e.preventDefault();
       if (!f.reportValidity()) return;
-      location.href = 'https://wa.me/919850752365?text=' + encodeURIComponent(text());
+      const num = (e.submitter && e.submitter.value) || '919850752365';
+      location.href = 'https://wa.me/' + num + '?text=' + encodeURIComponent(text());
     });
     // Show the form only on phones and tablets, where WhatsApp opens directly
     const mobile = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent) ||
