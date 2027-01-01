@@ -74,7 +74,13 @@
   const vb = $('.video-box');
   if (vb) {
     const v = $('video', vb), play = $('.play', vb);
-    if (matchMedia('(prefers-reduced-motion: reduce)').matches) { v.removeAttribute('autoplay'); v.pause(); }
+    // Load the 1 MB loop only when the video scrolls near the screen
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const start = () => { if (v.dataset.loop && !v.src) { v.src = v.dataset.loop; if (!still) v.play().catch(() => {}); } };
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { start(); io.disconnect(); } }, { rootMargin: '300px' });
+      io.observe(vb);
+    } else start();
     play.addEventListener('click', () => {
       v.src = vb.dataset.full; v.loop = false; v.muted = false; v.controls = true;
       v.play().catch(() => {});
